@@ -1,0 +1,10 @@
+[run]
+omit =
+    main_gui.py
+    main_cli.py
+    tests/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
